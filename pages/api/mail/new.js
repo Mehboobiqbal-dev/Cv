@@ -1,6 +1,9 @@
 import nodemailer from "nodemailer";
 
-const PORTFOLIO_EMAIL = "mehboobmehboob090@gmail.com";
+// The Gmail account that sends (and receives) contact-form messages. Set in .env.local and in
+// Vercel; GMAIL_APP_PASSWORD is the older name, still read so an existing setup keeps working.
+const PORTFOLIO_EMAIL = process.env.GMAIL_DEV_USER || "mehboobmehboob090@gmail.com";
+const GMAIL_PASSWORD = process.env.GMAIL_DEV_APP_PASSWORD || process.env.GMAIL_APP_PASSWORD;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const clean = (value, maxLength) =>
@@ -29,7 +32,7 @@ export default async function handler(req, res) {
     });
   }
 
-  if (!process.env.GMAIL_APP_PASSWORD) {
+  if (!GMAIL_PASSWORD) {
     return res.status(503).json({
       error: "Email delivery is not configured yet. Please email Mehboob directly.",
     });
@@ -39,7 +42,7 @@ export default async function handler(req, res) {
     service: "gmail",
     auth: {
       user: PORTFOLIO_EMAIL,
-      pass: process.env.GMAIL_APP_PASSWORD,
+      pass: GMAIL_PASSWORD,
     },
   });
 
