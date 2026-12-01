@@ -104,8 +104,10 @@ const Intro = () => {
             >
               I run day-to-day engineering for Road Biker&apos;s two Arabic
               e-commerce stores in Saudi Arabia and develop its Flutter app. I
-              also built Wordmark Remover: 239 free file tools with a public
-              API. Every project below is live.
+              also built and run my own products: AutoApplyAbroad, which applies
+              to jobs abroad for people from their own Gmail, and Wordmark
+              Remover, 239 free file tools with a public API. Every project
+              below is live.
             </p>
             <p
               className="hero-in mt-4 flex items-center gap-2 text-sm font-semibold text-slate-500 dark:text-slate-400"

@@ -1,6 +1,6 @@
 # Mehboob Iqbal
 
-> Web developer with nearly two years of production experience, based in Hail, Saudi Arabia. Available for remote work now and open to relocation. Runs day-to-day engineering for Road Biker's two live Arabic e-commerce stores and develops its Flutter app; built and operates Wordmark Remover, 239 free file tools with a public API. Stack: React, Next.js, TypeScript, Node.js, PHP, MySQL, Flutter.
+> Web developer with nearly two years of production experience, based in Hail, Saudi Arabia. Available for remote work now and open to relocation. Runs day-to-day engineering for Road Biker's two live Arabic e-commerce stores and develops its Flutter app; built and operates AutoApplyAbroad, a Rust and Node.js service that applies to jobs abroad for people from their own Gmail, and Wordmark Remover, 239 free file tools with a public API. Stack: React, Next.js, TypeScript, Node.js, Rust, PHP, MySQL, Flutter.
 
 ## Profile
 
@@ -22,6 +22,7 @@
 
 ## Projects (all live)
 
+- [AutoApplyAbroad](https://autoapplyabroad.com/): applies to jobs abroad for people every day from their own Gmail; collects adverts in 63 countries, finds and confirms the employer's hiring mailbox, sends the CV and letter, reads replies; Rust (Axum, Maud), Node.js, Tailwind CSS, Linux.
 - [Wordmark Remover](https://www.wordmarkremover.com/#toolbox): 239 free PDF, image, video and document tools with a free public API; Next.js, Node.js, FastAPI, Python.
 - [Road Biker](https://road-biker.com/): Arabic-first motorcycle e-commerce store in Saudi Arabia; OpenCart 3, Journal 3, PHP 8.1, MySQL.
 - [ILM Road Biker](https://ilm-roadbiker.com/): second Arabic storefront on the same stack.
@@ -32,9 +33,9 @@
 
 ## Skills
 
-- Languages: JavaScript, TypeScript, PHP, Python, SQL, Dart
+- Languages: JavaScript, TypeScript, PHP, Python, Rust, SQL, Dart
 - Frontend: React, Next.js, Tailwind CSS, MUI, Redux Toolkit, responsive and Arabic right-to-left UI
-- Backend: Node.js, Express, FastAPI, PHP, REST APIs, authentication and role-based access
+- Backend: Node.js, Express, FastAPI, PHP, Rust (Axum), REST APIs, authentication and role-based access
 - Data and infrastructure: MySQL, PostgreSQL, MongoDB, Docker, Linux, Nginx, Apache, AWS EC2, Vercel, GitHub Actions
 - E-commerce: OpenCart 3, Journal 3, WordPress, Apple Pay and instalment payments, shipping integrations, SEO
 - Mobile: Flutter

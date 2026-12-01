@@ -172,7 +172,7 @@ const CaseStudies = () => {
           </h2>
           <Reveal delay={0.2}>
             <p className="mt-5 text-center text-base leading-7 text-slate-600 dark:text-slate-300 md:text-lg">
-              Every project on this page is mine, and every one is live. Here are two in depth: the problem,
+              Every project on this page is mine, and every one is live. Here are three in depth: the problem,
               what I did and the result. Each screenshot moves through its live site as you scroll.
             </p>
           </Reveal>

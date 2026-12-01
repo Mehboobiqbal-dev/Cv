@@ -19,6 +19,7 @@ import {
   SiLinux,
   SiNginx,
   SiWordpress,
+  SiRust,
 } from "react-icons/si";
 import { DiJavascript1, DiReact, DiMongodb, DiSass, DiPython } from "react-icons/di";
 import { BsGit, BsGithub } from "react-icons/bs";
@@ -108,6 +109,10 @@ export const TechStackData = [
     ],
     Good: [
       {
+        name: "Rust",
+        icon: <SiRust className="md:text-4xl text-2xl" color="#dea584" />,
+      },
+      {
         name: "PostgreSQL",
         icon: <SiPostgresql className="md:text-4xl text-2xl" color="#336791" />,
       },
@@ -180,9 +185,9 @@ export const TechStackData = [
       },
     ],
     Others: [
-      { name: "Languages: JavaScript, TypeScript, PHP, Python, SQL, Dart" },
+      { name: "Languages: JavaScript, TypeScript, PHP, Python, Rust, SQL, Dart" },
       { name: "Frontend: React, Next.js, Tailwind CSS, MUI, Redux Toolkit, responsive and Arabic right-to-left UI" },
-      { name: "Backend: Node.js, Express, FastAPI, PHP, REST APIs, authentication and role-based access" },
+      { name: "Backend: Node.js, Express, FastAPI, PHP, Rust (Axum), REST APIs, authentication and role-based access" },
       { name: "Databases: MySQL, PostgreSQL, MongoDB" },
       { name: "E-commerce: OpenCart 3, Journal 3, WordPress, Apple Pay and instalment payments, shipping integrations, SEO" },
       { name: "Infrastructure: Linux, Docker, Nginx, Apache, AWS EC2, Vercel, GitHub Actions, Git" },

@@ -1,8 +1,36 @@
-// Only projects that are live today (checked 17 Nov 2026). Every image is a full-page capture of the
+// Only projects that are live today (checked 1 Dec 2026). Every image is a full-page capture of the
 // live site hosted in this repo (public/assets/projects), so a card never breaks because an outside
 // image host goes down, and the card can scroll through the whole page on hover.
 // Projects with a `caseStudy` are shown in the Case Studies section; the rest in "More live work".
 export const ProjectsData = [
+  {
+    projectName: "AutoApplyAbroad",
+    eyebrow: "My own product · newest",
+    liveUrl: "https://autoapplyabroad.com/",
+    projectImage: {
+      imageUrl: "/assets/projects/autoapplyabroad.jpg",
+      alt: "AutoApplyAbroad home page: we apply to jobs abroad for you, from your own Gmail",
+    },
+    description:
+      "A service that applies to jobs abroad for people every day, from their own Gmail: it collects new adverts in 63 countries, finds the employer's real hiring email, confirms the mailbox exists and sends the CV and letter. Any kind of work, from software to warehouse and care. I built the Rust website and the Node.js worker, and run it on my own Linux server.",
+    techs: ["Rust", "Axum", "Node.js", "Tailwind CSS", "SMTP / IMAP", "Gmail", "Linux", "SEO"],
+    featured: true,
+    caseStudy: {
+      problem:
+        "People looking for work abroad send hundreds of applications by hand, mostly into job-board forms that never answer, and paid agents often ask them for money for a job or a visa. They need their CV in front of real employers every day, without paying anyone for a job.",
+      built: [
+        "Designed and built it end to end: a Rust website (Axum, Maud, Tailwind CSS) with sign-up, dashboards, job targets, CV upload and admin, in English, Arabic and Bengali.",
+        "A Node.js worker that collects new adverts every day from company career boards, EURES and other public sources, searching each job title in the destination country's languages.",
+        "Finds the employer's hiring email and has the mail server confirm the mailbox before anything goes, then sends from the user's own Gmail within daily limits and reads replies and bounces over IMAP.",
+        "Secured and deployed it myself: encrypted Gmail credentials (AES-256-GCM), CSRF and session protection, systemd services on Linux, and SEO with sitemaps, structured data and IndexNow.",
+      ],
+      metrics: [
+        { to: 70, suffix: "K+", label: "live job adverts" },
+        { to: 63, label: "countries" },
+        { to: 44, label: "kinds of work" },
+      ],
+    },
+  },
   {
     projectName: "Wordmark Remover",
     eyebrow: "My own product",

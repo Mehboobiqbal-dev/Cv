@@ -20,7 +20,7 @@ const ChatSystem = dynamic(() => import("@/utils/ChatSystem"), { ssr: false });
 
 const SITE = "https://www.mehboobiqbal.site";
 const DESCRIPTION =
-  "Mehboob Iqbal, web developer: runs two live Arabic e-commerce stores and their Flutter app, and built Wordmark Remover, 239 free file tools with a public API. React, Next.js, TypeScript, Node.js, PHP, MySQL.";
+  "Mehboob Iqbal, web developer: runs two live Arabic e-commerce stores and their Flutter app, and built AutoApplyAbroad (automatic job applications abroad) and Wordmark Remover (239 free file tools). React, Next.js, Node.js, Rust, PHP, MySQL.";
 
 // Structured data so search engines show his name, role and profiles correctly.
 const personJsonLd = {
@@ -30,7 +30,7 @@ const personJsonLd = {
   jobTitle: "Web Developer",
   url: SITE,
   address: { "@type": "PostalAddress", addressLocality: "Hail", addressCountry: "SA" },
-  knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "PHP", "MySQL", "Flutter", "E-commerce"],
+  knowsAbout: ["React", "Next.js", "TypeScript", "Node.js", "Rust", "PHP", "MySQL", "Flutter", "E-commerce"],
   sameAs: ["https://www.linkedin.com/in/mehboob-iqbal-3b1263190", "https://github.com/Mehboobiqbal-dev"],
 };
 
@@ -57,7 +57,7 @@ const Home = () => {
         <meta content={SITE} property="og:url" />
         <meta content="Mehboob Iqbal | Web Developer" property="og:title" />
         <meta
-          content="Live e-commerce stores, a Flutter app with 5,000+ downloads and 239 free file tools. Available for remote work."
+          content="Live e-commerce stores, a Flutter app with 5,000+ downloads, an automatic job-application service and 239 free file tools. Available for remote work."
           property="og:description"
         />
         <meta content={`${SITE}/og-cover.jpg`} property="og:image" />

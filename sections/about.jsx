@@ -47,8 +47,10 @@ const About = () => {
             </p>
             <p className="mt-4 text-left text-lg leading-8 text-slate-600 dark:text-slate-300">
               Today I run the engineering behind Road Biker&apos;s two Arabic
-              e-commerce stores and their Flutter app. Before that I built my own
-              product, Wordmark Remover, and delivered client sites as a
+              e-commerce stores and their Flutter app, and I build my own
+              products: most recently AutoApplyAbroad, a Rust and Node.js
+              service that applies to jobs abroad for people. Before that I built
+              Wordmark Remover and delivered client sites as a
               freelancer, after a full-stack internship at Centangle Interactive
               and remote React work for a US startup. I like owning a system
               end to end: the interface, the API, the database and the server

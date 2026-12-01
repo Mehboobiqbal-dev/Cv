@@ -5,7 +5,7 @@ import { HiArrowUpRight } from "react-icons/hi2";
 import { ProjectsData } from "@/constants";
 import { Reveal, SplitText, Stagger, StaggerItem, TiltCard } from "@/components/motion/Motion";
 
-// The two case studies have their own section above; this grid shows the rest.
+// The case studies have their own section above; this grid shows the rest.
 const projects = ProjectsData.filter((project) => !project.caseStudy);
 
 const Projects = () => {
